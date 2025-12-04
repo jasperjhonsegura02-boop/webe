@@ -1,0 +1,257 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+
+}
+
+body {
+    background-image: linear-gradient(to right, rgb(196, 96, 56), rgb(196, 107, 56), rgb(207, 160, 106));
+}
+
+span {
+    font-family: cursive;
+    color: antiquewhite;
+}
+
+span {
+    font-family: cursive;
+    color: antiquewhite;
+}
+
+.intro p {
+    color: aliceblue;
+    font-size: 29px;
+}
+
+.intro {
+    padding: 100px 0 0 50px;
+
+}
+
+.introA img {
+    width: 290px;
+    height: 290px;
+    border-radius: 200px;
+    box-shadow: rgb(70, 68, 68) 0 0 10px 0;
+}
+
+.introA {
+    padding: 50px 120px 0 0;
+}
+
+.head {
+    background-image: linear-gradient(to right, rgb(201, 152, 96), rgb(233, 165, 88));
+    box-shadow: rgb(68, 67, 67) 0 0 10px;
+}
+
+.head img {
+    width: 130px;
+    margin: 0px 30px -80px 0;
+}
+
+.header,
+h1 p {
+    padding: 0px 0 20px 0;
+    color: azure;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: rgb(236, 218, 136);
+    justify-content: center;
+}
+
+.homecontent {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.nav a {
+    text-decoration: none;
+    font-size: larger;
+    font-weight: 900;
+    color: rgb(135, 139, 139);
+    padding: 0 10px 0 10px;
+
+
+}
+
+.nav a:hover {
+    background-color: rgb(235, 130, 33);
+    color: beige;
+    border-radius: 10px;
+
+
+}
+
+.column1 {
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding-top: 40px;
+
+}
+
+
+.card {
+    background-color: aliceblue;
+    width: 200px;
+    height: 300px;
+    border-radius: 20px;
+    border: solid 1px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.cardhead {
+    background-color: bisque;
+    border-radius: 20px 20px 0 0;
+}
+
+.cardhead h3 {
+    padding: 20px;
+}
+
+.card,
+.cardbody {
+    background-color: rgb(235, 150, 24);
+    border-radius: 20px 20px 20px 20px;
+}
+
+.cardbody ul {
+    padding: 7px;
+    font-weight: 800;
+    color: rgb(241, 234, 209);
+}
+
+.cardbody hr {
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+
+
+
+
+.column1p {
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding-top: 40px;
+
+}
+
+
+.cardp {
+    background-color: aliceblue;
+    width: 200px;
+    height: 145px;
+    border-radius: 20px;
+    border: solid 1px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.cardp:hover {
+    transform: scale(1.05);
+}
+
+.cardheadp {
+    background-image: linear-gradient(to right, rgb(228, 141, 91), rgb(226, 198, 105));
+    border-radius: 20px 20px 0 0;
+}
+
+.cardheadp h3 {
+    padding: 20px;
+}
+
+.cardheadf h3 {
+    padding: 9px;
+    background-image: linear-gradient(to right, rgb(228, 141, 91), rgb(226, 198, 105));
+    border-radius: 20px 20px 0 0;
+}
+
+.cardp,
+.cardbodyp {
+    border-radius: 20px 20px 20px 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.cardp img {
+    width: 200px;
+
+}
+
+.footer {
+    background-color: #1d1c1c;
+    padding: 10px;
+    text-align: center;
+    margin-top: 220px;
+    color: #ffffff;
+
+}
+
+.contact {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.aboutcontent {
+    text-align: center;
+    padding: 50px;
+}
+
+.cardheadp button {
+    position: absolute;
+    top: 65px;
+    left: 70px;
+    padding: 8px 14px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    z-index: 2;
+
+}
+
+.cardheadf button {
+    position: absolute;
+    top: 65px;
+    left: 70px;
+    padding: 8px 14px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    z-index: 2;
+
+}
+
+.themebtn {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 20px 500px 0 500px;
+
+}
+
+.themebtn button {
+    width: 100px;
+    height: 40px;
+    border-radius: 40px;
+    color: antiquewhite;
+    background-color: rgb(243, 180, 6);
+}
